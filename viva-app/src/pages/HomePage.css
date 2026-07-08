@@ -1,0 +1,240 @@
+.home-greeting {
+  margin-bottom: 4px;
+}
+
+.home-greeting h1 {
+  font-size: 1.35rem;
+}
+
+@media (min-width: 1024px) {
+  .home-greeting h1 {
+    font-size: 1.75rem;
+  }
+}
+
+.home-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Progress ring card */
+.home-progress-card h2 {
+  margin-bottom: 16px;
+}
+
+.home-progress-card__body {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-progress-ring {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.home-progress-ring svg {
+  width: 100%;
+  height: 100%;
+}
+
+.home-progress-ring__value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+/* Streak card */
+.home-streak-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  gap: 4px;
+  position: relative;
+  min-height: 160px;
+}
+
+.home-streak-card .pico-img {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  opacity: 0.6;
+}
+
+.home-streak-card__days {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.home-streak-card__label {
+  font-size: 0.85rem;
+  color: var(--brown-muted);
+  font-weight: 600;
+}
+
+/* Tips card */
+.home-tips-card {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+/* Mobile streak */
+.streak-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.streak-card__label {
+  font-size: 0.8rem;
+  color: var(--brown-muted);
+  font-weight: 600;
+  display: block;
+}
+
+.streak-card__days {
+  font-size: 2rem;
+  font-weight: 800;
+  display: block;
+  line-height: 1.2;
+}
+
+.streak-card__best {
+  font-size: 0.8rem;
+  color: var(--brown-muted);
+}
+
+/* Mission card mobile */
+.mission-card {
+  cursor: pointer;
+}
+
+.mission-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mission-card__icon {
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  background: rgba(74, 144, 217, 0.15);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mission-card__header > div {
+  flex: 1;
+}
+
+.mission-card__progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mission-card__progress .progress-track {
+  flex: 1;
+}
+
+.mission-card__count {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--brown-muted);
+}
+
+/* Missions list */
+.home-missions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.home-mission-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0ebe3;
+  font-size: 0.9rem;
+}
+
+.home-mission-item:last-child {
+  border-bottom: none;
+}
+
+.home-mission-item__title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.home-mission-item__xp {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--green-primary);
+}
+
+.home-mission-item__check {
+  width: 22px;
+  height: 22px;
+  background: var(--green-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+}
+
+.home-mission-item.done .home-mission-item__title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Reward card */
+.home-reward-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.home-reward-card .progress-track {
+  width: 100%;
+}
+
+/* Quick links */
+.home-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Grid placement */
+@media (min-width: 1024px) {
+  .home-progress-card {
+    grid-row: span 1;
+  }
+
+  .home-missions-card {
+    grid-column: span 2;
+  }
+}

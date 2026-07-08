@@ -1,0 +1,57 @@
+.level-up-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.level-up-pico {
+  margin: 16px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.level-up-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 20px 0 32px;
+  opacity: 0.9;
+  position: relative;
+  z-index: 1;
+}
+
+.level-rewards {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.level-reward {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 90px;
+}
+
+.level-reward__icon {
+  font-size: 1.5rem;
+}
+
+.level-reward__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.level-up-btn {
+  position: relative;
+  z-index: 1;
+  max-width: 280px;
+}

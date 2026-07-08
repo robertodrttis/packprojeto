@@ -1,0 +1,136 @@
+.trails-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.trails-filter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: var(--bg-white);
+  border: 1px solid #e8dfd3;
+  border-radius: 99px;
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trails-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1200px) {
+  .trails-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.trail-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 24px;
+  border: none;
+  border-radius: var(--radius);
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  min-height: 180px;
+  font-family: var(--font);
+  transition: transform 0.15s;
+  position: relative;
+  overflow: hidden;
+}
+
+.trail-card:hover {
+  transform: translateY(-2px);
+}
+
+.trail-card__content {
+  flex: 1;
+  z-index: 1;
+}
+
+.trail-card__icon {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.trail-card h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.trail-card p {
+  font-size: 0.8rem;
+  opacity: 0.85;
+  margin-bottom: 12px;
+}
+
+.trail-card .progress-track {
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 4px;
+}
+
+.trail-card__percent {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.trail-card .pico-img {
+  opacity: 0.5;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+
+/* Mobile categories */
+.lesson-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lesson-category {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px;
+  border: none;
+  border-radius: var(--radius);
+  color: white;
+  font-family: var(--font);
+  cursor: pointer;
+  text-align: left;
+  min-height: 72px;
+}
+
+.lesson-category__icon {
+  font-size: 1.5rem;
+}
+
+.lesson-category__title {
+  font-size: 1rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+.lesson-category__cactus {
+  font-size: 2rem;
+  opacity: 0.6;
+}
+
+.trails-footer {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+  opacity: 0.8;
+}

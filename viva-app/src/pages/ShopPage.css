@@ -1,0 +1,76 @@
+.shop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.shop-balance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: var(--bg-white);
+  border-radius: 99px;
+  box-shadow: var(--shadow);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.shop-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shop-tab {
+  padding: 8px 20px;
+  border: none;
+  background: var(--bg-white);
+  border-radius: 99px;
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--brown-muted);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+.shop-tab.active {
+  background: var(--navy);
+  color: white;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .shop-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
+
+.shop-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 24px 16px !important;
+}
+
+.shop-card__emoji {
+  font-size: 3rem;
+}
+
+.shop-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.shop-card__btn {
+  margin-top: auto;
+}

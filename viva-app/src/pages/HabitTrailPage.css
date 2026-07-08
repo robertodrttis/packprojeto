@@ -1,0 +1,61 @@
+.habit-trail {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-left: 8px;
+}
+
+.habit-step {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 12px;
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.habit-step__node {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  box-shadow: var(--shadow);
+}
+
+.habit-step--locked .habit-step__node {
+  opacity: 0.6;
+}
+
+.habit-step__card {
+  position: relative;
+  padding: 14px 16px;
+}
+
+.habit-step__card strong {
+  font-size: 0.95rem;
+  display: block;
+}
+
+.habit-step__arrow {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--brown-muted);
+}
+
+.habit-step__connector {
+  position: absolute;
+  left: 17px;
+  top: 36px;
+  bottom: 0;
+  width: 3px;
+  background: #e8dfd3;
+  z-index: 0;
+}
+
+.habit-step--completed .habit-step__connector {
+  background: var(--green-primary);
+}

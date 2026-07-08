@@ -1,0 +1,46 @@
+.settings-group h2 {
+  font-size: 0.85rem;
+  color: var(--brown-muted);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.settings-group {
+  margin-bottom: 20px;
+}
+
+.settings-list {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  background: none;
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--brown-text);
+  cursor: pointer;
+  border-bottom: 1px solid #f0ebe3;
+  text-align: left;
+}
+
+.settings-item:last-child {
+  border-bottom: none;
+}
+
+.settings-item:hover {
+  background: var(--bg-cream);
+}
+
+.settings-item span:last-child {
+  color: var(--brown-muted);
+  font-size: 1.2rem;
+}

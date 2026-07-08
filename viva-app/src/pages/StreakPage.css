@@ -1,0 +1,94 @@
+.streak-hero {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 24px 0 32px;
+}
+
+.streak-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 6px solid #c4a574;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-white);
+  box-shadow: var(--shadow-lg);
+}
+
+.streak-circle__number {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--brown-text);
+  line-height: 1;
+}
+
+.streak-circle__label {
+  font-size: 0.85rem;
+  color: var(--brown-muted);
+  font-weight: 600;
+}
+
+.streak-pico {
+  position: absolute;
+  top: -20px;
+  right: calc(50% - 120px);
+}
+
+.streak-week {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+.streak-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.streak-day__circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.streak-day--done .streak-day__circle {
+  background: var(--green-primary);
+  color: white;
+}
+
+.streak-day span {
+  font-size: 0.65rem;
+  color: var(--brown-muted);
+  font-weight: 600;
+}
+
+.streak-best {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--brown-muted);
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.streak-tip {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.streak-tip strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
